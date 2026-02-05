@@ -39,7 +39,7 @@ If you need a reliable, no‑nonsense storage browser that still includes advanc
 Install and launch the app. The left sidebar is used to configure and save connection profiles.
 
 **Screenshot placeholder:**  
-`[Insert screenshot: main window overview]`
+<img width="320" height="771" alt="image" src="https://github.com/user-attachments/assets/45a135ee-bbe1-4a47-9884-139df3078a2e" />
 
 ---
 
@@ -68,7 +68,7 @@ Install and launch the app. The left sidebar is used to configure and save conne
 - Use the new pagination arrows to navigate large folders (>1000 objects).  
 
 **Screenshot placeholder:**  
-`[Insert screenshot: browsing + breadcrumb + search + pagination]`
+<img width="1597" height="980" alt="image" src="https://github.com/user-attachments/assets/1769359d-4ae5-4210-9590-95e5aea19d1d" />
 
 ---
 
@@ -77,13 +77,11 @@ Install and launch the app. The left sidebar is used to configure and save conne
 ### Upload
 - Drag and drop files into the main list area.  
 - The transfer status window appears automatically during uploads.  
+<img width="1144" height="430" alt="image" src="https://github.com/user-attachments/assets/5559244f-4e03-40da-a9dd-08daf053f903" />
 
 ### Download
 - Right‑click any object → **Download**.  
 - For folders or buckets, download will pull all objects under that prefix.  
-
-**Screenshot placeholder:**  
-`[Insert screenshot: drag & drop upload + transfer status]`
 
 ---
 
@@ -96,7 +94,7 @@ Right‑click on objects for actions:
 - Copy actions (where supported)  
 
 **Screenshot placeholder:**  
-`[Insert screenshot: context menu]`
+<img width="838" height="287" alt="image" src="https://github.com/user-attachments/assets/28275bd1-31ec-4e63-8b20-b122f0b513ff" />
 
 ---
 
@@ -107,7 +105,8 @@ The right panel has tabs:
 - **Activity**: request/response logs  
 
 **Screenshot placeholder:**  
-`[Insert screenshot: property & activity tabs]`
+<img width="461" height="610" alt="image" src="https://github.com/user-attachments/assets/8a77b065-b7f5-4b49-8831-f93bcfcef432" />
+
 
 ---
 
@@ -117,7 +116,7 @@ Use the eye‑icon toggle to show versions & delete markers.
 Older versions appear indented and dimmed.  
 
 **Screenshot placeholder:**  
-`[Insert screenshot: versions view]`
+<img width="959" height="474" alt="image" src="https://github.com/user-attachments/assets/daf3d454-d2c9-4765-989f-c80379ea7426" />
 
 ---
 
@@ -127,7 +126,9 @@ Metrics summarize requests and bandwidth over the last 72 hours.
 Per‑profile metrics ensure usage is kept separate by account.
 
 **Screenshot placeholder:**  
-`[Insert screenshot: metrics window]`
+<img width="222" height="84" alt="image" src="https://github.com/user-attachments/assets/4e25d13f-a6c3-451b-a2b2-6253b6dd8c27" />
+
+<img width="511" height="365" alt="image" src="https://github.com/user-attachments/assets/72062c86-fa02-4fe8-b7b8-066cdbcb7f85" />
 
 ---
 
@@ -145,7 +146,8 @@ Steps:
 4. Create and run migration job  
 
 **Screenshot placeholder:**  
-`[Insert screenshot: migration wizard]`
+<img width="226" height="81" alt="image" src="https://github.com/user-attachments/assets/8192ba86-17ae-4001-9f46-7bb19e4ebfe3" />
+<img width="568" height="1138" alt="image" src="https://github.com/user-attachments/assets/9e386bf4-ae17-4ffe-a84a-6f2d3eb19419" />
 
 ---
 
@@ -157,11 +159,7 @@ Under **Edit → Upload Parameters**, you can tune:
 - Max concurrent requests  
 - Max bandwidth  
 
-These settings are saved **per profile**.
-
-**Screenshot placeholder:**  
-`[Insert screenshot: upload parameters window]`
-
+These settings are saved globally
 ---
 
 ## 11. Language
