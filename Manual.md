@@ -46,7 +46,7 @@ Install and launch the app. The left sidebar is used to configure and save conne
 ## 2. Connecting to Storage
 
 ### AWS S3 / S3‑Compatible
-1. Enter **Endpoint URL** (e.g., `s3.amazonaws.com` or your custom endpoint).  
+1. Enter **Endpoint URL** (e.g., `s3.amazonaws.com` or your custom endpoint e.g. (local S3 endpoint) http://192.168.xx.xx).  
 2. Enter **Region**, **Access Key**, and **Secret Key**.  
 3. Click **Connect**.  
 
