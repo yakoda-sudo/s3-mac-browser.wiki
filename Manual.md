@@ -6,7 +6,7 @@
 
 ## Introduction
 
-**s3-mac-browser** is a lightweight, professional macOS client for S3‑compatible storage and Azure Blob Storage. It is designed to be fast, simple, and powerful—no heavy setup, no clutter.  
+**s3-object-browser** is a lightweight, professional macOS client for S3‑compatible storage and Azure Blob Storage. It is designed to be fast, simple, and powerful—no heavy setup, no clutter.  
 
 Key highlights:
 - **Multi‑cloud ready:** AWS S3, S3‑compatible endpoints (Wasabi, MinIO, on‑prem), and Azure Blob (SAS).  
