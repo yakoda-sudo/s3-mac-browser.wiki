@@ -1,4 +1,4 @@
-# s3-mac-browser User Manual
+# s3-object-browser User Manual
 
 > **Note:** Replace the screenshot placeholders below with your own images when publishing to GitHub Wiki.
 
